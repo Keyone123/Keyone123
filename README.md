@@ -1,33 +1,41 @@
-# Kauã Marques
+<h1><picture><source media="(prefers-color-scheme: dark)" srcset="assets/abertura-dark.svg"><img src="assets/abertura-light.svg" width="100%" alt="Kauã Marques, desenvolvedor fullstack e mobile. Ciência da Computação na UFPI."></picture></h1>
 
-Sou desenvolvedor fullstack e mobile e estudo Ciência da Computação na UFPI.
+Oi, eu sou o Kauã! 👋 Gosto de construir o caminho inteiro: da tela no celular à API e ao banco de dados que fazem tudo funcionar.
 
-## UFPI Connect
+## 📡 UFPI Connect
 
-Um estudante se aproxima de um laboratório, abre o aplicativo e consulta os avisos daquele espaço. Essa é a proposta do UFPI Connect, meu TCC, que está em desenvolvimento.
+**E se a sala avisasse você quando algo mudou?** Um estudante chega perto de um laboratório, abre o aplicativo e consulta os avisos daquele espaço. Essa é a proposta do meu TCC, que está em desenvolvimento.
 
-O fluxo foi projetado assim:
+<a href="https://github.com/Keyone123/ufpi-connect#arquitetura-do-sistema"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ufpi-connect-dark.svg"><img src="assets/ufpi-connect-light.svg" width="100%" alt="Fluxo planejado do UFPI Connect: um ESP32 emite o sinal Bluetooth, o app em Flutter identifica a zona e a API em Spring Boot devolve os avisos."></picture></a>
 
-1. Um ESP32 instalado em cada espaço emite um sinal Bluetooth.
-2. O aplicativo em Flutter usa esse sinal para identificar a zona mais próxima.
-3. A API em Spring Boot devolve os avisos daquela zona, cadastrados pelos responsáveis em um painel web.
+Os avisos serão publicados em um painel web pelos responsáveis de cada espaço.
 
-Como o sinal Bluetooth oscila, o aplicativo só deverá confirmar a mudança de sala depois de várias leituras seguidas. Esse cálculo será feito no próprio celular, sem rastrear o estudante.
-
-**Até aqui:** modelei o banco de dados e implementei a consulta da API que devolve apenas os avisos públicos e dentro do prazo de cada local, com testes de integração. O aplicativo, o painel e o firmware são as próximas etapas.
+**Já construí** o banco de dados e a consulta da API que entrega só os avisos públicos e dentro do prazo. **Agora vêm** o painel, o aplicativo e o firmware.
 
 [Ver o código](https://github.com/Keyone123/ufpi-connect) · [Entender a arquitetura](https://github.com/Keyone123/ufpi-connect#arquitetura-do-sistema)
 
-## Outros trabalhos
+## 🛠️ Mais trabalhos meus
 
-**[Majula](https://github.com/Keyone123/majula)**\
-Aplicativo em Flutter e Firebase que reúne tarefas, hábitos, agenda e treinos, com registro de carga e repetições por série.
+<a href="https://github.com/Keyone123/majula"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/majula-dark.svg"><img src="assets/majula-light.svg" width="400" alt="Majula: aplicativo em Flutter e Firebase que reúne tarefas, hábitos, agenda e treinos."></picture></a>
+<a href="https://github.com/Keyone123/gym-manager"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gym-manager-dark.svg"><img src="assets/gym-manager-light.svg" width="400" alt="gym-manager: API em Java, Spring Boot e PostgreSQL com histórico de treinos, evolução de carga e recordes por exercício."></picture></a>
 
-**[gym-manager](https://github.com/Keyone123/gym-manager)**\
-API em Java, Spring Boot e PostgreSQL que guarda o histórico de treinos e calcula carga máxima, volume e recorde pessoal por exercício.
+Clique em um projeto para abrir o código ou [veja todos os repositórios](https://github.com/Keyone123?tab=repositories).
 
-Também trabalho com React, Vue, Angular, React Native, Ruby on Rails, Python e Docker. [Ver todos os repositórios](https://github.com/Keyone123?tab=repositories).
+## ✨ O que você encontra no meu trabalho
 
-## Contato
+- 🧩 **Visão do todo:** transito entre mobile, web, API e banco de dados, e penso em como as partes se encaixam.
+- 🧪 **Atenção aos detalhes:** no UFPI Connect, testei até o instante exato em que um aviso começa e deixa de valer.
+- 🔒 **Cuidado com quem usa:** no Majula, as regras do banco permitem que cada pessoa acesse apenas os próprios dados.
 
-[LinkedIn](https://www.linkedin.com/in/kau%C3%A3-marques-a92106251/) · [E-mail](mailto:mkaua1011@gmail.com) · [Instagram](https://www.instagram.com/keyone1255/)
+## 🚀 Tecnologias
+
+**Mobile:** Flutter · React Native\
+**Web:** React · Vue · Angular\
+**Backend:** Java · Spring Boot · Ruby on Rails · Python\
+**Dados e ambiente:** PostgreSQL · Firebase · Docker
+
+## 💬 Vamos conversar?
+
+<a href="https://www.linkedin.com/in/kau%C3%A3-marques-a92106251/"><img src="assets/contato-linkedin.svg" height="44" alt="LinkedIn"></a>
+<a href="mailto:mkaua1011@gmail.com"><img src="assets/contato-email.svg" height="44" alt="E-mail"></a>
+<a href="https://www.instagram.com/keyone1255/"><img src="assets/contato-instagram.svg" height="44" alt="Instagram"></a>
